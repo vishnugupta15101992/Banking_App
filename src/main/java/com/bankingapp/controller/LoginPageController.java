@@ -22,4 +22,8 @@ public class LoginPageController {
 
         return "login"; // login.html
     }
+   //test 
+    public String check() {
+    	return "";
+    }
 }
