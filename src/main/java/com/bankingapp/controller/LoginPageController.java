@@ -22,7 +22,7 @@ public class LoginPageController {
 
         return "login"; // login.html
     }
-   //test 
+   //test checkk
     public String check() {
     	return "";
     }
