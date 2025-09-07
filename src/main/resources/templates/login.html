@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Login | Banking App</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div class="container">
+        <h2>Banking Login</h2>
+       
+
+
+<!-- Error Message -->
+<div th:if="${errorMessage}" class="error-box">
+    <p th:text="${errorMessage}"></p>
+</div>
+
+<!-- Logout Message -->
+<div th:if="${logoutMessage}" class="success-box">
+    <p th:text="${logoutMessage}"></p>
+</div>
+
+
+
+
+        <form th:action="@{/login}" method="post">
+            <label>Username:</label>
+            <input type="text" name="username" required>
+
+            <label>Password:</label>
+            <input type="password" name="password" required>
+
+            <button type="submit">Login</button>
+        </form>
+        <p>Don’t have an account? <a th:href="@{/register}">Register Here</a></p>
+    </div>
+</body>
+</html>

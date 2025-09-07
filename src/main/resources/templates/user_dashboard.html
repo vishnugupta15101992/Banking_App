@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>MyBank - User Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/dashboard.css}">
+</head>
+<body>
+
+<header>
+    <h1>Welcome to MyBank</h1>
+</header>
+
+<nav>
+    <span th:text="'Logged in as: ' + ${fullName}">User Name</span>
+    <a class="logout-btn" th:href="@{/logout}">Logout</a>
+</nav>
+
+<div class="container">
+    <div class="welcome">Hello, <strong th:text="${fullName}">User</strong>! Here's your dashboard:</div>
+
+
+    <div class="card-container">
+        <div class="card">
+            <h3>💸 Fund Transfer</h3>
+            <p>Send money securely to other accounts.</p>
+            <a th:href="@{/transfer}">Transfer Now →</a>
+        </div>
+        <div class="card">
+            <h3>💼 Balance Enquiry</h3>
+            <p>Check your current account balance instantly.</p>
+            <a th:href="@{/balance}">Check Balance →</a>
+        </div>
+        <div class="card">
+            <h3>📜 Transaction History</h3>
+            <p>View your recent transactions in detail.</p>
+            <a th:href="@{/transactions}">View History →</a>
+        </div>
+        <div class="card">
+            <h3>🏦 Loan Enquiry</h3>
+            <p>Check loan eligibility and current status.</p>
+            <a th:href="@{/loan}">Loan Info →</a>
+        </div>
+        <div class="card">
+            <h3>👤 My Profile</h3>
+            <p>Update or view your profile information.</p>
+            <a th:href="@{/profile}">View Profile →</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Fund Transfer | Banking App</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container">
+    <h2>Fund Transfer</h2>
+
+    <form th:action="@{/transfer}" th:object="${transferRequest}" method="post">
+       
+        <input type="hidden" th:field="*{fromAccount}" required />
+
+        <label>Enter Account Number:</label>
+        <input type="text" th:field="*{toAccount}" required />
+
+        <label>Amount:</label>
+        <input type="number" th:field="*{amount}" step="0.01" required />
+
+        <button type="submit">Transfer</button>
+    </form>
+ <a th:href="@{/dashboard}">← Back to Dashboard</a>
+    <p th:text="${message}" style="color:green;"></p>
+</div>
+</body>
+</html>

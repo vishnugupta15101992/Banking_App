@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Balance Enquiry | Banking App</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container">
+    <h2>Balance Enquiry</h2>
+    <p><strong>Account Number:</strong> <span th:text="${accountNumber}"></span></p>
+    <p><strong>Available Balance:</strong> ₹<span th:text="${balance}"></span></p>
+
+    <a th:href="@{/dashboard}">← Back to Dashboard</a>
+</div>
+</body>
+</html>
